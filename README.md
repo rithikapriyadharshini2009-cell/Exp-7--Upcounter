@@ -1,5 +1,7 @@
 # Exp-7--Upcounter
 # Design and Verification of a 4-bit Synchronous Up-Counter
+## NAME: RITHIKA PRIYADHARSHINI
+## DATE: 25/11/2026
 ## Aim
 To design and verify a 4-bit Synchronous Up-Counter using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
 
@@ -88,6 +90,7 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+<img width="1600" height="839" alt="WhatsApp Image 2026-12-10 at 8 22 32 PM" src="https://github.com/user-attachments/assets/615b27e8-f264-4170-83d0-2533470fdc9b" />
 
 
 
